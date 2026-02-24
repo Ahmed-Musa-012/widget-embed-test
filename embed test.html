@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Study Schedule Widget</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  padding: 20px;
+}
+.card {
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+.time {
+  color: #4CAF50;
+  font-weight: bold;
+}
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4CAF50;
+  color: white;
+}
+button:hover {
+  background: #45a049;
+}
+</style>
+</head>
+
+<body>
+
+<h2>📅 Morning Routine</h2>
+
+<div class="card">
+  <div class="time">5:50 AM</div>
+  🕌 Salat Al-Fajr
+</div>
+
+<div class="card">
+  <div class="time">7:30 AM</div>
+  📘 Study Session – Inorganic Chemistry
+  <br>
+  <button onclick="markDone(this)">Mark Done</button>
+</div>
+
+<script>
+function markDone(btn){
+  btn.innerText = "Completed ✓";
+  btn.style.background = "#555";
+}
+</script>
+
+</body>
+</html>
