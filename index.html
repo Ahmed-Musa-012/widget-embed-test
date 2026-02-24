@@ -49,16 +49,28 @@ button:hover {
   <div class="time">7:30 AM</div>
   📘 Study Session – Inorganic Chemistry
   <br>
-  <button onclick="markDone(this)">Mark Done</button>
+  <button id="btn1" onclick="markDone(this, 'study1')">Mark Done</button>
 </div>
 
 <script>
-function markDone(btn){
+function markDone(btn, id){
+  localStorage.setItem(id, "done");
   btn.innerText = "Completed ✓";
   btn.style.background = "#555";
 }
+
+function checkStatus(){
+  if(localStorage.getItem("study1") === "done"){
+    const btn = document.getElementById("btn1");
+    btn.innerText = "Completed ✓";
+    btn.style.background = "#555";
+  }
+}
+
+window.onload = checkStatus;
 </script>
 
 </body>
 
 </html>
+
